@@ -1,0 +1,6 @@
+{
+  "mode": "software",
+  "port": "",
+  "baud": 115200,
+  "resetDelayMs": 1200
+}

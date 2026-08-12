@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Paper Download Batch Fixture</title>
+<style>
+  body { font-family: sans-serif; background: #f4f6fb; margin: 0; padding: 24px; }
+  .row { display: flex; align-items: center; gap: 16px; padding: 12px 16px; margin-bottom: 10px;
+         background: #fff; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .row h3 { margin: 0; flex: 1; font-size: 15px; }
+  button { border: none; border-radius: 6px; padding: 8px 14px; cursor: pointer; font-size: 13px; }
+  .download { background: #2563eb; color: #fff; }
+  .back { background: #e5e7eb; color: #111; margin-top: 16px; }
+</style>
+</head>
+<body>
+  <h1>Paper Download Batch Fixture</h1>
+  <p>Static fixture page used by <code>tests/test_api_smoke.py</code> to exercise the visual/image-anchor batch-click flow against a real DOM.</p>
+  <div id="rows">
+    <div class="row"><h3>Paper row 1</h3><button class="download">Download</button></div>
+    <div class="row"><h3>Paper row 2</h3><button class="download">Download</button></div>
+    <div class="row"><h3>Paper row 3</h3><button class="download">Download</button></div>
+  </div>
+  <button class="back">Back</button>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend
+ui_app/node_modules/
+
+# Local runtime state (see mouse_backend_settings.example.json)
+mouse_backend_settings.json
+
+# Legacy / local-only working files (not part of the published project)
+backup_before_codex_sync_*/
+ui_src/
+ui.zip
